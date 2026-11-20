@@ -435,7 +435,7 @@ deckData.Research["Hastur"] = [
       }
     },
     "Wilderness": {
-      "intro": "You come across the Yellow Sign carved into a smooth rock face, glowing as if lit from within. You sense power emanating from its contours, evaluating you front a distance. If you have a Deal Condition, the power imbues you with its vile blessing gain this Clue or improve 1 skill of your choice."
+      "intro": "You come across the Yellow Sign carved into a smooth rock face, glowing as if lit from within. You sense power emanating from its contours, evaluating you from a distance. If you have a Deal Condition, the power imbues you with its vile blessing; gain this Clue or improve 1 skill of your choice."
     },
     "Sea": {
       "intro": "You infiltrate a ship operated by the Cult of the Yellow Sign. If you have an Ally Asset, your companion's carelessness frequently endangers your tenuous position; impair <img src=\"images/Influence.webp\"> or <img src=\"images/Will.webp\">. You investigate the shady operation (<img src=\"images/Observation.webp\">).",
