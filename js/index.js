@@ -52,7 +52,7 @@ function addDreamQuestEncounterButton() {
 function addEncounterAction(buttonContainer, action) {
   const actionElement = document.createElement("p");
   actionElement.classList.add("encounter-action");
-  actionElement.textContent = action;
+  actionElement.innerHTML = action;
 
   buttonContainer.insertAdjacentElement("beforebegin", actionElement);
   buttonContainer.remove();
