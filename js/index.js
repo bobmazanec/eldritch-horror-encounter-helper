@@ -624,13 +624,16 @@ function putSecretsOfThePastRumorIntoPlay(event) {
 function readAlound(text) {
   if (!document.getElementById("read-encounter-text").checked) return;
 
-  const spokenText = text.replace(
-    /<img\b[^>]*?\bsrc="images\/([^.]*)\.[^"]*"[^>]*>\s*(?:([+-])\s*(\d+))?/gi,
-    (_match, skill, sign, modifier) => {
-      if (!sign) return skill;
-      return `${skill} ${sign === "+" ? "plus" : "minus"} ${modifier}`;
-    }
-  );
+  // Remove "[sic]" annotations and convert image-based skill checks to spoken text.
+  const spokenText = text
+    .replace(/\[<i>sic<\/i>\]\s*/gi, "")
+    .replace(
+      /<img\b[^>]*?\bsrc="images\/([^.]*)\.[^"]*"[^>]*>\s*(?:([+-])\s*(\d+))?/gi,
+      (_match, skill, sign, modifier) => {
+        if (!sign) return skill;
+        return `${skill} ${sign === "+" ? "plus" : "minus"} ${modifier}`;
+      }
+    );
   const utterance = new SpeechSynthesisUtterance(spokenText);
   speechSynthesis.speak(utterance);
 }
