@@ -94,7 +94,7 @@ deckData.Research["Nyarlathotep"] = [
     "Sea": {
       "intro": "Visions of those you have hurt weigh heavily on your conscience (<img src=\"images/Will.webp\">); roll 1 fewer die for each Eldritch token you have.",
       "choices": {
-        "Pass": "You suspect you have been intentionally led down thus path by another and forgive yourself; gain this Clue and you may discard 1 Eldritch token.",
+        "Pass": "You suspect you have been intentionally led down thus [<i>sic</i>] path by another and forgive yourself; gain this Clue and you may discard 1 Eldritch token.",
         "Fail": ""
       }
     }

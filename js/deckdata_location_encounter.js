@@ -692,9 +692,9 @@ deckData["America"] = [
       }
     },
     "San Francisco": {
-      "intro": "A tall, gaunt man with a bald, skull-like head introduces himself as Surama and offers to teach you the secrets of Atlantis. However, you can sense he is trying to manipulate you as he speaks. You may gain Dark Pact Condition to improve <img src=\"images/Observation.webp\"> and 1 other skill of your choice.",
+      "intro": "A tall, gaunt man with a bald, skull-like head introduces himself as Surama and offers to teach you the secrets of Atlantis. However, you can sense he is trying to manipulate you as he speaks. You may gain a Dark Pact Condition to improve <img src=\"images/Observation.webp\"> and 1 other skill of your choice.",
       "choices": {
-        "Gain Dark Pact Condition to improve <img src=\"images/Observation.webp\"> and 1 other skill of your choice": "",
+        "Gain a Dark Pact Condition to improve <img src=\"images/Observation.webp\"> and 1 other skill of your choice": "",
         "Do not improve <img src=\"images/Observation.webp\"> and 1 other skill of your choice": ""
       }
     },
@@ -1340,7 +1340,7 @@ deckData["America"] = [
     "Arkham": {
       "intro": "You ask Gilman House Hotel staff in Innsmouth for help (<img src=\"images/Influence.webp\">).",
       "choices": {
-        "Pass": "The cleric shows you the lost and found; gain 1 random Magical Asset from the deck.",
+        "Pass": "The clerk shows you the lost and found; gain 1 random Magical Asset from the deck.",
         "Fail": "Their silence and large, bulbous eyes haunt your dreams; gain 1 Madness Condition."
       }
     },

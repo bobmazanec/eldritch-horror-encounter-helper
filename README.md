@@ -17,6 +17,6 @@ Game progress is saved automatically in the browser as you play. Use **Load Last
 
 ## Encounter Data
 
-The `js/deckdata_*.js` files contain an encoding of encounter text copyrighted by [Fantasy Flight Games](https://www.fantasyflightgames.com/en/products/eldritch-horror/). These files are generated from HTML pages saved from the [Eldritch Horror Wiki](https://eldritch-horror.fandom.com/wiki/Eldritch_Horror_Wiki). These generated files are current with the relevant wiki pages as of __19 November 2026__.
+The `js/deckdata_*.js` files contain an encoding of encounter text copyrighted by [Fantasy Flight Games](https://www.fantasyflightgames.com/en/products/eldritch-horror/). These files are generated from HTML pages saved from the [Eldritch Horror Wiki](https://eldritch-horror.fandom.com/wiki/Eldritch_Horror_Wiki). These generated files are current with the relevant wiki pages as of __2 December 2026__.
 
 Use `html2json/parse_html_to_deck_data.rb`to  generate the `js/deckdata_*.js` files . See the `html2json/README.md` file for instructions on how to fetch the HTML pages and run the parser.

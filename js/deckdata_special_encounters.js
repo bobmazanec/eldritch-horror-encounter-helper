@@ -2592,7 +2592,7 @@ deckData.Special = {
             }
           },
           "Fail": {
-            "intro": "The man shotus for his comrades, and in response, you hear the wretched shriek of a flying polyp. Lose 1 Sanity. You defend yourself against the beast (<img src=\"images/Strength.webp\">-1).",
+            "intro": "The man shouts for his comrades, and in response, you hear the wretched shriek of a flying polyp. Lose 1 Sanity. You defend yourself against the beast (<img src=\"images/Strength.webp\">-1).",
             "choices": {
               "Pass": "You manage to escape with your life; place 1 Eldritch token on the current Adventure.",
               "Fail": ""
