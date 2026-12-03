@@ -242,7 +242,7 @@ deckData['Dream-Quest'] = {
         "Resolve the pass effect to go toward the sound": {
           "intro": "The voice draws you into the Vale of Pnath (<img src=\"images/Will.webp\">-1).",
           "choices": {
-            "Pass": "The see that your friend is now a ghoul, but he offers you a gift; gain 1 Artifact.",
+            "Pass": "The [<i>sic</i>] see that your friend is now a ghoul, but he offers you a gift; gain 1 Artifact.",
             "Fail": "You are paralyzed with fear as a dhole devours your friends; lose 1 Sanity and discard 1 Ally Asset."
           }
         },
