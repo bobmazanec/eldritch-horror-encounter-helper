@@ -87,6 +87,12 @@ class deck {
       cardIndex = this.searchArray(cards, callback);
     }
 
+    if (cardIndex === -1) {
+      // Not in the draw stack or the discard pile
+      // (splice(-1, 1) would remove the last card of the discard pile instead)
+      return undefined;
+    }
+
     const card = cards.splice(cardIndex, 1)[0];
 
     if (card && discardIfFound) {
